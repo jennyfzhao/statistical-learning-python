@@ -1,0 +1,22 @@
+# The course environment. Lab 1 builds it on the SCC in two steps, because you need the GitHub
+# CLI before you can accept an assignment and get this file. First a starter environment:
+#
+#   module load miniconda
+#   conda create -y -n bf550 -c conda-forge python=3.13 gh
+#   conda activate bf550
+#
+# then everything else from here — the same command to run whenever this file changes, since
+# later sets may add a package:
+#
+#   conda env update -n bf550 -f environment.yml
+name: bf550
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy>=2.4
+  - matplotlib
+  - pytest=9.0.2
+  - ipykernel
+  - jupyterlab
+  - gh          # the GitHub CLI — `gh student submit` runs from this env on the SCC
