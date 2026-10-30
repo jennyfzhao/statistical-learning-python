@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "bf550-fall-2026"
+assignment: "bf550-scikit-learn-tutorial"
+owner:
+  username: "jennyfzhao"
+  id: 179511394
+  accepted_at: "2026-10-30T15:46:36Z"
+source:
+  owner: "bu-cds-bf550"
+  owner_id: 316344997
+  repo: "bf550-scikit-learn-tutorial"
+  branch: "main"
