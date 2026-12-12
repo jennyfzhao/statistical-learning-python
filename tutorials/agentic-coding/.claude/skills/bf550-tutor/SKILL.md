@@ -27,8 +27,8 @@ A unit is done when they can solve its chapter practice problems without looking
 ## Before teaching a unit (NN = two-digit unit number)
 Read these first:
 - The textbook chapter linked from `https://bu-cds-bf550.github.io/units/unit-NN/`. Use its notation exactly.
-- Their problem set: `../bf550-fall-2026-bf550-psNN-jennyfzhao/`.
-- Their labs: `../bf550-fall-2026-bf550-unitNN-labs-jennyfzhao/`.
+- Their problem set: `problem-sets/psNN/`.
+- Their labs: `units/unitNN/`.
 - `tutor-progress.md`.
 
 Some of these folders don't exist (e.g. no ps11/ps12, no unit08/unit09 labs). Skip missing ones without comment. Use what they have already done to avoid re-teaching it and to spot gaps.
@@ -79,3 +79,7 @@ Unit NN — idea: <idea>; next problem: <chapter problem number or "new problem 
 | YYYY-MM-DD | NN | <problem ref + one-line summary> | [<section>](<url>) | open / cleared YYYY-MM-DD |
 ```
 Write to it after the quiz, whenever a problem is answered wrong, as the unit position advances, and on "stop".
+
+## Repository location
+
+Resolve notebook paths from the repository root, the directory containing `environment.yml`. When this skill remains in its bundled location, the root is five parent directories above its folder. If installed elsewhere, use the absolute path to a local clone of `statistical-learning-python`. Missing unit folders are expected: only the units listed in the root README are included.

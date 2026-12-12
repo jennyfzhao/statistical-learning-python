@@ -2,22 +2,24 @@
 
 Python notebooks exploring statistical inference and predictive modeling through biological examples, from allele frequencies and ancient DNA to gene panels, clinical classification, and age-associated methylation.
 
+**Author:** Jenny Zhao
+
 **Tools:** NumPy · SciPy · pandas · Matplotlib · scikit-learn · statsmodels
 
-## Problem sets
+## Analysis notebooks
 
-| Notebook | Question |
+| Notebook | Focus |
 | --- | --- |
-| [PS01](problem-sets/ps01/ps01.ipynb) | Counting a thing you cannot see |
-| [PS02](problem-sets/ps02/ps02.ipynb) | How common is the bitter-tasting allele? |
-| [PS03](problem-sets/ps03/ps03.ipynb) | How many of your discoveries are real? |
-| [PS04](problem-sets/ps04/ps04.ipynb) | Is it the biology, or the null? |
-| [PS05](problem-sets/ps05/ps05.ipynb) | How much of the extract is ancient? |
-| [PS06](problem-sets/ps06/ps06.ipynb) | Stable, rejecting, or infected? |
-| [PS07](problem-sets/ps07/ps07.ipynb) | Can the gene panel replace the growth test? |
-| [PS08](problem-sets/ps08/ps08.ipynb) | Which genes, and how many? |
-| [PS09](problem-sets/ps09/ps09.ipynb) | Which patients carry familial hypercholesterolemia? |
-| [PS10](problem-sets/ps10/ps10.ipynb) | Which CpG sites change with age? |
+| [PS01](problem-sets/ps01/ps01.ipynb) | Simulation foundations and study design |
+| [PS02](problem-sets/ps02/ps02.ipynb) | Estimating bitter-tasting allele frequency |
+| [PS03](problem-sets/ps03/ps03.ipynb) | Null distributions and discovery reliability |
+| [PS04](problem-sets/ps04/ps04.ipynb) | Population structure and null-model calibration |
+| [PS05](problem-sets/ps05/ps05.ipynb) | Estimating ancient DNA mixture fractions |
+| [PS06](problem-sets/ps06/ps06.ipynb) | Classifying transplant states from methylation |
+| [PS07](problem-sets/ps07/ps07.ipynb) | Evaluating a gene-panel classifier |
+| [PS08](problem-sets/ps08/ps08.ipynb) | Feature selection and generalization |
+| [PS09](problem-sets/ps09/ps09.ipynb) | Tree-based clinical classification |
+| [PS10](problem-sets/ps10/ps10.ipynb) | Age-associated methylation and batch effects |
 
 ## Supporting notebooks
 
@@ -36,6 +38,10 @@ Python notebooks exploring statistical inference and predictive modeling through
 | [scikit-learn](tutorials/scikit-learn/) | Estimator interfaces and cross-validation |
 | [statsmodels](tutorials/statsmodels/) | Linear regression and model formulas |
 | [agentic-coding](tutorials/agentic-coding/) | Agentic coding and tutor design |
+
+## Start here
+
+PS08 examines feature selection and generalization, PS09 compares tree-based classifiers and feature importance, and PS10 evaluates age associations with batch adjustment and interactions. Supporting PCA and clustering notebooks explore scaling, validation, and misleading structure in simulated data.
 
 ## Running the notebooks
 

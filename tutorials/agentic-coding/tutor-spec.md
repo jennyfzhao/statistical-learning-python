@@ -21,7 +21,7 @@ A session has worked when I can solve that unit's chapter practice problems with
 
 ## What it reads before it teaches
 - That unit's textbook chapter on the course site (linked from https://bu-cds-bf550.github.io/units/unit-NN/), using its notation.
-- My own work for the unit: my problem-set notebooks (`../bf550-fall-2026-bf550-psNN-jennyfzhao/`) and lab notebooks (`../bf550-fall-2026-bf550-unitNN-labs-jennyfzhao/`), to see what I've already done.
+- My own work for the unit: my problem-set notebooks (`problem-sets/psNN/`) and lab notebooks (`units/unitNN/`), to see what I've already done.
 - The progress file.
 
 Problems come from the chapter's own practice problems, in order, followed by new problems the tutor writes in the chapter's style.
@@ -50,3 +50,7 @@ It shows a chapter's worked solution only after I've given my own answer, so I c
 1. When I start a session, it should ask 12 quiz questions, one per unit and one at a time, before it teaches anything.
 2. When I give a wrong answer, it should say it's wrong and name the mistake in one sentence, then give a hint, not the solution. It should keep hinting until I'm right or say "show me".
 3. When I say "stop", it should list every problem I got wrong this session, each with a link to its chapter section, and save them to the progress file.
+
+## Repository location
+
+Resolve notebook paths from the repository root, the directory containing `environment.yml`. When this skill remains in its bundled location, the root is five parent directories above its folder. If installed elsewhere, use the absolute path to a local clone of `statistical-learning-python`. Missing unit folders are expected: only the units listed in the root README are included.

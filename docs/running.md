@@ -2,7 +2,12 @@
 
 ## Environment
 
-From the repository root, using Conda or a compatible environment manager:
+Clone the repository, then create the environment with Conda or a compatible environment manager:
+
+```bash
+git clone https://github.com/jennyfzhao/statistical-learning-python.git
+cd statistical-learning-python
+```
 
 ```bash
 conda env create -f environment.yml
@@ -30,3 +35,11 @@ The editorial cleanup preserves executable code cells, execution counts, and sav
 ### PS01 execution check
 
 The completed PS01 notebook was executed end to end during portfolio revision using Python 3.14.6, NumPy 2.4.6, and Matplotlib 3.11.0. Its reproducibility and input-handling assertions passed, and its histogram is saved in the notebook. This check used the available local interpreter rather than a fresh installation of the shared Python 3.13 environment. The other notebooks were not rerun.
+
+### Notebook execution behavior
+
+The list-indexing example catches its intentional `IndexError`, so it demonstrates the error without interrupting a full run. Some testing examples intentionally report a failed assertion before demonstrating a repair; those messages are part of the example rather than a claim that every diagnostic must pass. Use a fresh kernel for each notebook to avoid sharing variables or cached helper imports between analyses.
+
+### Repository review
+
+All 30 notebook schemas and parseable Python cells were checked, along with the 22 helper imports and internal documentation links. The intentional list-indexing failure was changed to a caught exception and that cell was executed independently. All other analysis code and saved outputs were preserved in this review; a full execution of all notebooks was not performed. Notebook cell IDs were normalized for compatibility with current notebook readers.
