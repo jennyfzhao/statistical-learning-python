@@ -2,7 +2,7 @@
 
 Python notebooks exploring statistical inference and predictive modeling through biological examples, from allele frequencies and ancient DNA to gene panels, clinical classification, and age-associated methylation.
 
-**Author:** Jenny Zhao
+**Author:** Jenny Zhao, revised from Boston University's BF550 course
 
 **Tools:** NumPy · SciPy · pandas · Matplotlib · scikit-learn · statsmodels
 
