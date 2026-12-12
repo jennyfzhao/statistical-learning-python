@@ -25,4 +25,4 @@ The agentic-coding tutorial additionally uses Claude Code for its agent interact
 
 ## Validation scope
 
-The cleanup preserves notebook files and saved outputs byte for byte. Helper imports and bundled relative data paths have been checked without executing the notebooks. The consolidated environment has not been installed or tested through a full notebook rerun. Course prompts and submission-related cells inside notebooks remain in their original form.
+The editorial cleanup preserves executable code cells, execution counts, and saved outputs. Markdown cells now describe the analysis and its discussion. Helper imports and bundled relative data paths have been checked without executing the notebooks. The consolidated environment has not been installed or tested through a full notebook rerun. Historical code comments and check labels may retain original section references.

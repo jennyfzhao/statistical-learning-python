@@ -43,4 +43,4 @@ One [Conda environment](environment.yml) covers the Python dependencies. Data ta
 
 ## Background
 
-Developed during Boston University BF550. [Source repositories](docs/sources.md) and their commit histories are preserved. Notebook content and saved outputs retain their original form.
+Developed during Boston University BF550. [Source repositories](docs/sources.md) and their commit histories are preserved. Notebook prose is organized into methods, implementation, validation, and discussion. Executable code and saved outputs are preserved; PS01 remains a preliminary setup and design notebook.
