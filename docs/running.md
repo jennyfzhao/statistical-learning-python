@@ -26,3 +26,7 @@ The agentic-coding tutorial additionally uses Claude Code for its agent interact
 ## Validation scope
 
 The editorial cleanup preserves executable code cells, execution counts, and saved outputs. Markdown cells now describe the analysis and its discussion. Helper imports and bundled relative data paths have been checked without executing the notebooks. The consolidated environment has not been installed or tested through a full notebook rerun. Historical code comments and check labels may retain original section references.
+
+### PS01 execution check
+
+The completed PS01 notebook was executed end to end during portfolio revision using Python 3.14.6, NumPy 2.4.6, and Matplotlib 3.11.0. Its reproducibility and input-handling assertions passed, and its histogram is saved in the notebook. This check used the available local interpreter rather than a fresh installation of the shared Python 3.13 environment. The other notebooks were not rerun.
