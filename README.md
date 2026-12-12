@@ -1,33 +1,46 @@
 # Statistical Learning with Python
 
-A collection of BF550 problem sets, unit exercises, and tutorials developed at Boston University. Each source repository is preserved in its own folder with its Git commit history.
+Python notebooks exploring statistical inference and predictive modeling through biological examples, from allele frequencies and ancient DNA to gene panels, clinical classification, and age-associated methylation.
 
-## Contents
+**Tools:** NumPy · SciPy · pandas · Matplotlib · scikit-learn · statsmodels
 
-| Folder | Original repository |
+## Problem sets
+
+| Notebook | Question |
 | --- | --- |
-| [problem-sets/ps01](problem-sets/ps01/) | [ps01](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-ps01-jennyfzhao) |
-| [problem-sets/ps02](problem-sets/ps02/) | [ps02](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-ps02-jennyfzhao) |
-| [problem-sets/ps03](problem-sets/ps03/) | [ps03](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-ps03-jennyfzhao) |
-| [problem-sets/ps04](problem-sets/ps04/) | [ps04](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-ps04-jennyfzhao) |
-| [problem-sets/ps05](problem-sets/ps05/) | [ps05](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-ps05-jennyfzhao) |
-| [problem-sets/ps06](problem-sets/ps06/) | [ps06](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-ps06-jennyfzhao) |
-| [problem-sets/ps07](problem-sets/ps07/) | [ps07](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-ps07-jennyfzhao) |
-| [problem-sets/ps08](problem-sets/ps08/) | [ps08](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-ps08-jennyfzhao) |
-| [problem-sets/ps09](problem-sets/ps09/) | [ps09](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-ps09-jennyfzhao) |
-| [problem-sets/ps10](problem-sets/ps10/) | [ps10](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-ps10-jennyfzhao) |
-| [units/unit01](units/unit01/) | [unit01-labs](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-unit01-labs-jennyfzhao) |
-| [units/unit02](units/unit02/) | [unit02-labs](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-unit02-labs-jennyfzhao) |
-| [units/unit03](units/unit03/) | [unit03-labs](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-unit03-labs-jennyfzhao) |
-| [units/unit04](units/unit04/) | [unit04-labs](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-unit04-labs-jennyfzhao) |
-| [units/unit05](units/unit05/) | [unit05-labs](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-unit05-labs-jennyfzhao) |
-| [units/unit06](units/unit06/) | [unit06-labs](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-unit06-labs-jennyfzhao) |
-| [units/unit07](units/unit07/) | [unit07-labs](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-unit07-labs-jennyfzhao) |
-| [units/unit10](units/unit10/) | [unit10-labs](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-unit10-labs-jennyfzhao) |
-| [units/unit11](units/unit11/) | [unit11-labs](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-unit11-labs-jennyfzhao) |
-| [units/unit12](units/unit12/) | [unit12-labs](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-unit12-labs-jennyfzhao) |
-| [tutorials/scikit-learn](tutorials/scikit-learn/) | [scikit-learn-tutorial](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-scikit-learn-tutorial-jennyfzhao) |
-| [tutorials/statsmodels](tutorials/statsmodels/) | [statsmodels-tutorial](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-statsmodels-tutorial-jennyfzhao) |
-| [tutorials/agentic-coding](tutorials/agentic-coding/) | [agentic-coding-tutorial](https://github.com/bu-bioinfo-classrooms/bf550-fall-2026-bf550-agentic-coding-tutorial-jennyfzhao) |
+| [PS01](problem-sets/ps01/ps01.ipynb) | Counting a thing you cannot see |
+| [PS02](problem-sets/ps02/ps02.ipynb) | How common is the bitter-tasting allele? |
+| [PS03](problem-sets/ps03/ps03.ipynb) | How many of your discoveries are real? |
+| [PS04](problem-sets/ps04/ps04.ipynb) | Is it the biology, or the null? |
+| [PS05](problem-sets/ps05/ps05.ipynb) | How much of the extract is ancient? |
+| [PS06](problem-sets/ps06/ps06.ipynb) | Stable, rejecting, or infected? |
+| [PS07](problem-sets/ps07/ps07.ipynb) | Can the gene panel replace the growth test? |
+| [PS08](problem-sets/ps08/ps08.ipynb) | Which genes, and how many? |
+| [PS09](problem-sets/ps09/ps09.ipynb) | Which patients carry familial hypercholesterolemia? |
+| [PS10](problem-sets/ps10/ps10.ipynb) | Which CpG sites change with age? |
 
-The folders contain the original notebooks, supporting files, and saved outputs. Review each folder’s documentation and input paths before running its code.
+## Supporting notebooks
+
+| Folder | Focus |
+| --- | --- |
+| [Unit 01](units/unit01/) | Python fundamentals and testing |
+| [Unit 02](units/unit02/) | Arrays, simulation, and p-values |
+| [Unit 03](units/unit03/) | Random draws and hierarchical simulation |
+| [Unit 04](units/unit04/) | Boolean masks and read filtering |
+| [Unit 05](units/unit05/) | Dictionaries and log probabilities |
+| [Unit 06](units/unit06/) | Array operations and classification metrics |
+| [Unit 07](units/unit07/) | Data splitting, cross-validation, and permutation tests |
+| [Unit 10](units/unit10/) | Logistic and negative binomial regression |
+| [Unit 11](units/unit11/) | Principal component analysis |
+| [Unit 12](units/unit12/) | Clustering |
+| [scikit-learn](tutorials/scikit-learn/) | Estimator interfaces and cross-validation |
+| [statsmodels](tutorials/statsmodels/) | Linear regression and model formulas |
+| [agentic-coding](tutorials/agentic-coding/) | Agentic coding and tutor design |
+
+## Running the notebooks
+
+One [Conda environment](environment.yml) covers the Python dependencies. Data tables remain beside their notebooks, and shared checking utilities live in [`shared/checks/`](shared/checks/). See [setup and execution](docs/running.md) for commands and working-directory details.
+
+## Background
+
+Developed during Boston University BF550. [Source repositories](docs/sources.md) and their commit histories are preserved. Notebook content and saved outputs retain their original form.

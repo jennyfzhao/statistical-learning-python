@@ -1,0 +1,15 @@
+name: bf550
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy>=2.4
+  - scipy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - statsmodels
+  - pytest=9.0.2
+  - pytest-bdd=8.1.0
+  - ipykernel
+  - jupyterlab
